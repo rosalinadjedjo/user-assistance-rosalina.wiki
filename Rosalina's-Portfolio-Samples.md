@@ -12,3 +12,5 @@ Here is my documentation.
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+
+![typing on a notebook](https://github.com/rosalinadjedjo/user-assistance-rosalina/blob/main/photo-1604933762161-67313106146c.jfif)
